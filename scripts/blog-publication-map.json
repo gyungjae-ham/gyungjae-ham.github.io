@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "checked_at": "2026-11-07T10:00:09+09:00",
-  "scope": "Obsidian numbered work logs 01–63",
+  "checked_at": "2026-11-28T10:00:04+09:00",
+  "scope": "Obsidian numbered work logs 01–68",
   "note": "Repository editorial state only; publication is verified separately in GitHub Actions. Withheld sources require evidence review before reconsideration. A changed source hash does not authorize duplicate publication.",
   "entries": [
     {
@@ -444,7 +444,7 @@
     },
     {
       "source_id": "log:39",
-      "source_sha256": "b8eb1e0ff8b9515a072315a20678da5b8984b12cc9579a40ebf44c8386ac81f7",
+      "source_sha256": "2212b02cbf690e9841b02e5bbaec3b139becf11aab4c5ebff7d179c4303d66f4",
       "post": "src/content/posts/escrow-return-fee-uncertain-result.md",
       "state": "ready_in_repository",
       "relation": "new_post",
@@ -453,9 +453,10 @@
       "publication_date_basis": "work_period_start",
       "pubDatetime": "2026-09-01T00:00:00+09:00",
       "editorial_revision": "2026-10-13-original-voice-context-examples",
-      "follow_up_through": "2026-11-04",
+      "follow_up_through": "2026-11-18",
       "follow_up_relation": "integrated_into_existing_post",
-      "editorial_reason": "기존 글에 후속 정책·현재 병합 상태와 검증 한계를 통합; 작업일 유지"
+      "editorial_reason": "신규 취소 정책과 기존 예약 복구 조건 분리 통합",
+      "checked_at": "2026-11-28T10:00:04+09:00"
     },
     {
       "source_id": "log:40",
@@ -510,7 +511,7 @@
     },
     {
       "source_id": "log:44",
-      "source_sha256": "b79dfbc7ed8ed74cbeea35eece8b7bb49ae461bb739b90254ba93e6e2b02bdfe",
+      "source_sha256": "6a647c5de7ec4a1549ea806489c686da927c34610a01c5dd83535bba0bfdf153",
       "post": "src/content/posts/seller-brand-coupon-scope-settlement.md",
       "state": "ready_in_repository",
       "relation": "new_post",
@@ -519,9 +520,10 @@
       "publication_date_basis": "work_period_start",
       "pubDatetime": "2026-09-28T00:00:00+09:00",
       "editorial_revision": "2026-10-13-original-voice-context-examples",
-      "follow_up_through": "2026-10-08",
+      "follow_up_through": "2026-11-18",
       "follow_up_relation": "integrated_into_existing_post",
-      "editorial_reason": "입력 경로별 적용 대상 검증과 비활성 쿠폰 추천 제외를 기존 글에 통합했습니다. 적용·관리 PR의 main 병합 상태와 QA의 기존 실패·마이그레이션 재검증 및 운영 결과 미확인을 반영합니다."
+      "editorial_reason": "활성 매핑과 오래된 팝업 방어 통합; 데이터 커버리지 및 DB 통합 미확인",
+      "checked_at": "2026-11-28T10:00:04+09:00"
     },
     {
       "source_id": "log:45",
@@ -649,10 +651,11 @@
       "work_date_precision": "day",
       "publication_date_basis": "verified_own_commit_author_date_kst",
       "pubDatetime": "2026-10-27T00:00:00+09:00",
-      "source_sha256": "5396e090cd45fbf32ea0e6ab1e5966c02e1ca3c47c6e4400d600e4fd51a3470e",
-      "editorial_reason": "기존 글에 후속 정책·현재 병합 상태와 검증 한계를 통합; 작업일 유지",
-      "follow_up_through": "2026-11-02",
-      "follow_up_relation": "integrated_into_existing_post"
+      "source_sha256": "e0dc6e095a36dbbb1528e9ed98210e53f2d5781d986c13e6361e9ac3053c65ef",
+      "editorial_reason": "중복 출력·지표 계약·Profiler 선택 통합; 실제 수신·운영 배포 미확인",
+      "follow_up_through": "2026-11-13",
+      "follow_up_relation": "integrated_into_existing_post",
+      "checked_at": "2026-11-28T10:00:04+09:00"
     },
     {
       "source_id": "log:55",
@@ -748,7 +751,7 @@
       "post": "src/content/posts/cosmetic-product-validation-review-visibility.md",
       "state": "ready_in_repository",
       "relation": "new_post",
-      "editorial_reason": "최종 저장값 검증과 검수 전 공개 조회를 한 등록 흐름으로 통합; 리뷰 중",
+      "editorial_reason": "최종 저장값·신규 검수·공개 차단에 권한·재검수 경합 통합; main 병합, 운영 미확인",
       "work_date_start": "2026-11-04",
       "source_work_date_start": "2026-11-04",
       "work_date_precision": "day",
@@ -757,16 +760,84 @@
     },
     {
       "source_id": "log:63",
-      "source_sha256": "b6909d5658a7b3559695265e0808cff78c9901ff2a892ff06c41dc8a828477a1",
+      "source_sha256": "6426a69f359e47ac87074646ab3364f1c57ff91b74a404cc755d154912ef9126",
       "post": "src/content/posts/cosmetic-product-validation-review-visibility.md",
       "state": "ready_in_repository",
       "relation": "merged_follow_up",
-      "editorial_reason": "동일 화장품 등록 정책의 저장·공개 연결 사례로 로그 62와 통합",
+      "editorial_reason": "권한·재검수·이미지 및 관리자 입력 경합 통합; main 병합 및 운영 미확인 반영",
       "work_date_start": "2026-11-04",
       "source_work_date_start": "2026-11-05",
       "work_date_precision": "day",
       "publication_date_basis": "verified_own_commit_author_date_kst",
-      "pubDatetime": "2026-11-04T00:00:00+09:00"
+      "pubDatetime": "2026-11-04T00:00:00+09:00",
+      "follow_up_relation": "integrated_into_existing_post",
+      "follow_up_through": "2026-11-11",
+      "checked_at": "2026-11-28T10:00:04+09:00"
+    },
+    {
+      "source_id": "log:67",
+      "post": "src/content/posts/virtual-account-expiry-atomic-drain.md",
+      "state": "ready_in_repository",
+      "relation": "new_post",
+      "pubDatetime": "2026-11-13T00:00:00+09:00",
+      "work_date_start": "2026-11-13",
+      "work_date_precision": "day",
+      "publication_date_basis": "verified_own_commit_author_date_kst",
+      "source_sha256": "2836b3a68db2a163d337a2c1bb2624f27ab5b1014a2dba5a8330d0ceeae9b0a6",
+      "editorial_reason": "주문별 원자 취소와 고정 후보 전체 검사; 기존 금융 응답 복구와 구분",
+      "checked_at": "2026-11-28T10:00:04+09:00"
+    },
+    {
+      "source_id": "log:66",
+      "post": "src/content/posts/search-coupon-badge-page-query.md",
+      "state": "ready_in_repository",
+      "relation": "new_post",
+      "pubDatetime": "2026-11-13T00:00:00+09:00",
+      "work_date_start": "2026-11-13",
+      "work_date_precision": "day",
+      "publication_date_basis": "verified_own_commit_author_date_kst",
+      "source_sha256": "231763b2edcb6000781f0a4bbca0a5e037d181a2d4c6e768525651e945812d7c",
+      "editorial_reason": "검색 배지의 페이지별 조회와 결과 동등성 사례; 상품 상세 후보 조회와 다른 경로이며 replica와 writer/API 성능 구분",
+      "checked_at": "2026-11-28T10:00:04+09:00"
+    },
+    {
+      "source_id": "log:68",
+      "post": "src/content/posts/point-restoration-original-expiry.md",
+      "state": "ready_in_repository",
+      "relation": "new_post",
+      "pubDatetime": "2026-11-16T00:00:00+09:00",
+      "work_date_start": "2026-11-16",
+      "work_date_precision": "day",
+      "publication_date_basis": "verified_own_commit_author_date_kst",
+      "source_sha256": "6f545c2b89dde899c12e7200588aa6e66b5c5f2b9a93404e9083578216b0c1f8",
+      "editorial_reason": "최초 적립 건·만료일·계보별 복원 한도의 독립 사례",
+      "checked_at": "2026-11-28T10:00:04+09:00"
+    },
+    {
+      "source_id": "log:64",
+      "post": "src/content/posts/delivery-group-current-category.md",
+      "state": "ready_in_repository",
+      "relation": "new_post",
+      "pubDatetime": "2026-11-06T00:00:00+09:00",
+      "work_date_start": "2026-11-06",
+      "work_date_precision": "day",
+      "publication_date_basis": "verified_own_commit_author_date_kst",
+      "source_sha256": "fd53fbbaf8e3d3b90a403d3d917d3a4a1557ad6dcca98275e59bf73c38a6fb4d",
+      "editorial_reason": "현재 카테고리 일괄 조회와 전용 응답의 독립 사례; 통합 테스트 미실행",
+      "checked_at": "2026-11-28T10:00:04+09:00"
+    },
+    {
+      "source_id": "log:65",
+      "post": "src/content/posts/draw-closure-purchase-availability.md",
+      "state": "ready_in_repository",
+      "relation": "new_post",
+      "pubDatetime": "2026-11-09T00:00:00+09:00",
+      "work_date_start": "2026-11-09",
+      "work_date_precision": "day",
+      "publication_date_basis": "verified_own_commit_author_date_kst",
+      "source_sha256": "14e3ba6a87f0e74edd518f41f57a8090041e3d1c335f5f24e5d92d01cf8c010a",
+      "editorial_reason": "뽑기 마감·기존 쿠폰 구매·재입고의 독립 사례; DB 통합 미실행",
+      "checked_at": "2026-11-28T10:00:04+09:00"
     }
   ],
   "publication_date_policy": {
